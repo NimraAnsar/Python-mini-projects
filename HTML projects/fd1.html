@@ -1,0 +1,200 @@
+
+<!-- saved from url=(0048)http://127.0.0.1:5500/HTML%20TUTORIAL/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</head><body>
+
+--&gt;
+
+
+
+
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Development</title>
+    <link rel="icon" type="image/png" href="http://127.0.0.1:5500/Html%20pics/frend.png">
+
+
+    <header>
+      <h2>WELCOME!To The Core Of Frontend Development</h2>
+  <a href="http://127.0.0.1:5500/HTML%20TUTORIAL/hello%20.html" target="_blank" title="Goes to home">     
+   <p>Home</p></a> 
+   <a href="http://127.0.0.1:5500/HTML%20TUTORIAL/hello%20.html" target="_blank" title="For futher information.">
+   <p>Information</p></a>
+   <a href="http://127.0.0.1:5500/HTML%20TUTORIAL/hello%20.html" target="_blank" title="More about Us.">
+   <p>About Us</p></a>
+   <hr>
+    </header>
+    <main>
+       <u><h2>What is Frontend Development?</h2></u>
+    <h3>Introduction:</h3>
+<p>The modern world depends heavily on websites and web applications. We use websites for education, shopping, communication, banking, entertainment, business, and many other activities. Behind every website is a combination of technologies and people who design, develop, test, and maintain it.
+One of the most important areas of web development is frontend development. The frontend is the part of a website that users can see and interact with. It includes everything from the navigation bar, buttons, images, forms, colors, and text to animations and interactive features.
+A frontend developer uses technologies such as HTML, CSS, and JavaScript to create these interfaces. However, modern frontend development involves much more than these three technologies. Developers also work with responsive design, APIs, Git and GitHub, frameworks such as React, browser developer tools, accessibility, performance, security, and many other tools.</p>
+<h3>What Is Web Development?</h3>
+<p>Web development is the process of creating and maintaining websites and web applications.
+When you visit a website, several things work together behind the scenes. Your browser requests information from a server, receives files and data, and then displays the website on your screen.
+Web development is commonly divided into three areas:</p>
+<list><ol>
+<li><h4>Frontend Development:</h4>
+<p>Frontend development focuses on the part of the website that users see and interact with.</p></li>
+<li><h4>Backend Development:</h4>
+<p>Backend development focuses on the server, databases, authentication, business logic, and processing of information.</p></li>
+<li><h4>Full-Stack Development:</h4>
+<p>A full-stack developer works with both frontend and backend development.</p></li>
+</ol></list>
+<p>A simple representation is:</p><pre><big>
+                                       WEB DEVELOPMENT   
+                        ┌──────────────────────│────────────────────────┐
+             FRONTEND DEVELOPMENT .                          BACK DEVELOPMENT .         
+                        │                                               │
+                        │                                               │
+      ┌─────────────────│───────────────────┐         ┌─────────────────│───────────────────┐                         
+     HTML              CSS             JAVASCRIPT    SERVER                             DATABASE </big>  </pre> 
+<h2><u>Frontend Development</u></h2>       
+<p>Frontend development is the part of web development responsible for everything the user can see and interact with.Frontend development is the process of creating the visual and interactive part of a website or web application.
+It is sometimes called client-side development because much of the frontend code runs in the user's web browser.
+For example, on a shopping website:</p>
+<list>
+    <ul>Product images
+        <li>Product names</li>
+        <li>Prices</li>
+        <li>Buttons</li>
+        <li>Menus</li>
+        <li>Menus</li>
+        <li>Login form</li>
+        <li>Shopping cart</li>
+        <li>Animations</li>
+        <li>Page layout</li>
+    </ul>
+</list>
+<h3>The Three Core Technologies of Frontend Development:</h3>
+<p>The foundation of frontend development consists of three major technologies that are Html,Css and JavaScript.
+A simple way to understand them is to imagine a house.</p><ul><list>
+<li><a href="https://www.w3schools.com/html/" target="_blank" title="info of html">HTML</a>is the structure of the house.</li>
+<li><a href="https://www.w3schools.com/css/css_intro.asp" target="_blank" title="info of css">CSS</a>is the paint, decoration, furniture, and appearance.</li>
+<li><a href="https://www.w3schools.com/js/" target="_blank" title="info of javascript">JAVASCRIPT</a>provides behavior and functionality.</li></list></ul>
+<a href="https://cloudinary.com/guides/front-end-development/front-end-development-the-complete-guide" target="_blank" title="More about Frontend Development">
+                              <img src="./fd1_files/front.png" alt="logo" width="850"> </a>
+
+<h3><u>HTML:</u></h3>
+<p>HTML (HyperText Markup Language) is the standard markup language used to create the basic structure and content of a webpage. It tells the browser what different parts of a webpage are, such as headings, paragraphs, images, links, buttons, lists, and forms. HTML provides the foundation of a website, while CSS and JavaScript are used to improve its appearance and functionality.
+Example:HTML creates the skeleton of a webpage</p>
+<b>Frameworks/related tools:</b><p>HTML itself does not have a framework in the same way JavaScript does. However, developers use technologies such as Bootstrap and Tailwind CSS alongside HTML to build interfaces faster.</p>
+<h3><u>CSS:</u></h3>
+<p>CSS (Cascading Style Sheets) is a stylesheet language used to design and style the elements of a webpage. It controls how HTML content looks and how it is arranged on the screen. CSS can be used to set colors, fonts, sizes, spacing, borders, backgrounds, layouts, animations, and responsive designs. It helps make websites attractive, organized, and suitable for different screen sizes.
+For example:HTML creates a button, while CSS decides how that button looks.</p>
+<b>Popular CSS frameworks/tools:</b>
+<p>There are many CSS frameworks and related styling tools. The most commonly known ones include:</p><list><ul>
+<li><a href="https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)" target="_blank" title="More about Bootstrap">Bootstrap</a> provides ready-made components and responsive layouts.</li>
+<li><a href="https://www.geeksforgeeks.org/css/introduction-to-tailwind-css/" target="_blank" title="More about tailwind">Tailwind CSS</a> provides utility classes for creating customized designs quickly.</li></ul></list>
+<a href="https://strapi.io/blog/best-css-frameworks" target="_blank" title="More about CSS,and its frameworks">
+                              <img src="./fd1_files/csss.png" alt="logo" width="900"> </a>
+
+
+<h3><u>JAVASCRIPT:</u></h3>
+<p>JavaScript (JS) is a programming language used to make websites interactive, dynamic, and functional. It allows a webpage to respond to user actions such as clicks, typing, scrolling, and form submissions. JavaScript can also change webpage content, create interactive menus and animations, perform calculations, validate forms, and communicate with servers or APIs.
+For example, when you click "Add to Cart" and the cart updates without reloading the page, JavaScript is usually involved.</p>
+<b>Popular JavaScript frameworks/libraries:</b><list><ul>
+<li><a href="https://strapi.io/blog/what-is-react-js" target="_blank" title="More about React">React </a>widely used for building interactive user interfaces.</li>
+<li><a href="https://www.browserstack.com/guide/what-is-angularjs-framework" target="_blank" title="More about Angular">Angular </a>a complete framework for building large web applications.</li>
+<li><a href="https://www.sanity.io/glossary/vue-js" target="_blank" title="More about Vue.js">Vue.js</a> a flexible and beginner-friendly framework for user interfaces.</li>
+<li><a href="https://vercel.com/i/what-is-svelte" target="_blank" title="More about Svelte">Svelte </a>a modern approach that compiles components into efficient JavaScript.</li></ul></list>
+ <a href="https://strapi.io/blog/frameworks-for-javascript-app-developlemt" target="_blank" title="More about JS,its libraries and frameworks">
+                         <img src="./fd1_files/javass.png" alt="logo" width="1000"> </a>
+
+<h2><u>Conclusion:</u></h2><p>
+Frontend development is much more than simply writing HTML, CSS, and JavaScript. These three technologies form the foundation, but a modern frontend developer also needs to understand responsive design, browser behavior, the DOM, APIs, Git and GitHub, accessibility, performance, UI/UX, debugging, and eventually modern tools such as React and TypeScript.</p>
+</main>
+    <hr>
+    <footer>
+      <p> For More quries:</p>
+      <a href="https://www.w3schools.com/whatis/whatis_frontenddev.asp" target="_blank" title="For quries">
+      <p>Click me!</p></a>
+      <p></p>For contact:abc123@gmail.com<p></p>
+      <p>Phone #:123-456-67790</p>
+      <label for="oo">Share your review:</label>
+      <textarea id="oo" type="text"></textarea>
+      <br>
+      ©All Copyrights Reserved
+    </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+
+
+</body></html>
