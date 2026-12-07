@@ -1,13 +1,13 @@
-#PYTHON WEIGHT CONVERTOR
-weight=float(input("Enter your weight:"))
-unit=str(input("Enter unit(kg/lb):"))         #lb...unit of pounds
-if(unit=="kg"):
- weight=weight*2.205                          #1kg=2.205lb
- unit="lb"
- print("Your weight is:",round(weight,3),(unit))
-elif(unit=="lb"):
- weight=weight/2.205
- unit="kg"
- print("Your weight is:",round(weight,3),unit)
+#PYTHON TEMPERATURE CONVERTOR
+Temperature=float(input("Enter Temperature:"))
+unit=input("Enter unit(C/F):")
+if(unit=="C"):
+    temp=(round((Temperature*9)/5+32,1))
+    unit="F"                                          
+    print(f"Temperature is:{temp}\u00B0{unit}")
+elif(unit=="F"):
+    temp=round((Temperature-32)*5/9,1)
+    unit="C"
+    print(f"Temperature is:{temp}\u00B0{unit}")
 else:
-    print("Invalid unit!")
+    print(unit,"is invalid  for unit!")
