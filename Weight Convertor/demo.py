@@ -1,4 +1,3 @@
-
 #PYTHON WEIGHT CONVERTOR
 weight=float(input("Enter your weight:"))
 unit=str(input("Enter unit(kg/lb):"))         #lb...unit of pounds
@@ -11,4 +10,4 @@ elif(unit=="lb"):
  unit="kg"
  print("Your weight is:",round(weight,3),unit)
 else:
-    print("Invalid unit!")
+    print("Invalid unit!")  
